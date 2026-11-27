@@ -477,10 +477,16 @@ footer {
 
 .inscription {
 
+    // Links pasted from the CMS often show a raw URL as their text; without
+    // this an unbreakable URL widens the whole page on mobile.
+    a {
+        overflow-wrap: anywhere;
+    }
+
     @media(min-width:992px) {
         .parent {
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             grid-template-rows: 1fr;
             grid-column-gap: 0px;
             grid-row-gap: 0px;
@@ -498,7 +504,7 @@ footer {
     @media(max-width:992px) {
         .parent {
             display: grid;
-            grid-template-columns: 1fr;
+            grid-template-columns: minmax(0, 1fr);
             grid-template-rows: repeat(2, 1fr);
             grid-column-gap: 0px;
             grid-row-gap: 0px;
