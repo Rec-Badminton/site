@@ -53,7 +53,7 @@ creneaux:
       - niveaux: _data/niveaux/Demi-licence.yml
     description: 'Entrainement adultes pour les compétiteurs confirmés (à partir du classement P10) '
     isFull: false
-    isWaitingList: true
+    isWaitingList: false
   - jour: Mardi
     start: 20h30
     end: 22h00
@@ -129,7 +129,7 @@ creneaux:
   - jour: Vendredi
     start: 20h00
     end: 22h00
-    salle: _data/salles/Gymnase-Mendes.yml
+    salle: _data/salles/Gymnase-Montbarrot.yml
     niveaux:
       - niveaux: _data/niveaux/Adulte-jeu-libre.yml
       - niveaux: _data/niveaux/Adulte-encadr.yml
